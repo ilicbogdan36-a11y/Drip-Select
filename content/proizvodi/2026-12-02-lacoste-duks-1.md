@@ -2,7 +2,7 @@
 title: Lacoste Duks
 brand: Lacoste
 category: Gornji deo
-price: 5999
+price: 6000
 size: S
 color: Krem
 condition: 9
