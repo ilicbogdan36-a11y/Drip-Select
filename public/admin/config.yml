@@ -23,7 +23,7 @@ collections:
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     fields:
       - { label: "Naziv artikla", name: "title", widget: "string" }
-      - { label: "Brend", name: "brand", widget: "select", options: ["Nike", "Jordan", "The North Face", "Napapijri", "Hugo", "Boss", "Hugo Boss", "Tommy Hilfiger", "Ralph Lauren", "New Balance", "Ostalo"] }
+      - { label: "Brend", name: "brand", widget: "select", options: ["Nike", "Jordan", "The North Face", "Napapijri", "Hugo", "Boss", "Hugo Boss", "Tommy Hilfiger", "Ralph Lauren", "New Balance", "Fred Perry", "Ostalo"] }
       # gornji/donji deo: obavezno; koristi se za filter na sajtu i prikazuje se na karticama, stranici proizvoda i u korpi
       # (bez podrazumevane vrednosti, da se mora svesno izabrati i da pantalone slučajno ne završe kao gornji deo)
       - label: "Gornji ili donji deo"
