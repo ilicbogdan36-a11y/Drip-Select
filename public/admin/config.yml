@@ -40,7 +40,7 @@ collections:
         required: false
         min: 0
         hint: "Ostavi prazno ako nema sniženja. Upiši samo cenu po kojoj je artikal stvarno bio na prodaji. Mora biti veća od cene iznad, a procenat sniženja se računa sam."
-      - { label: "Veličina", name: "size", widget: "select", options: ["S", "M", "L", "XL", "XXL"] }
+      - { label: "Veličina", name: "size", widget: "select", options: ["XS", "S", "M", "L", "XL", "XXL"] }
       # boja se bira sa spiska (bez kucanja); filter na sajtu nijanse grupiše pod osnovnu boju (Svetlo Plava i Tamno Plava su pod "Plava")
       - label: "Boja"
         name: "color"
