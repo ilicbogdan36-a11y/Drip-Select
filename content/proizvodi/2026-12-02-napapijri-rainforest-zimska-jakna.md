@@ -3,7 +3,7 @@ title: Napapijri Rainforest Zimska Jakna
 brand: Napapijri
 category: Gornji deo
 price: 12000
-size: M
+size: S
 color: Crna
 condition: 9
 image: /images/products/1103-2-1-.png
