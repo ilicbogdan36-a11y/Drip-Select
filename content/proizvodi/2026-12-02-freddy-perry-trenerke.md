@@ -6,10 +6,10 @@ price: 7000
 size: M
 color: Krem
 condition: 9
-image: /images/products/1103-2-12-.png
-image2: /images/products/1103-2-13-.png
-image3: /images/products/1103-2-14-.png
-image4: /images/products/1103-2-15-.png
+image: /images/products/1103-2-12--1.webp
+image2: /images/products/1103-2-13--1.webp
+image3: /images/products/1103-2-14--1.webp
+image4: /images/products/1103-2-15--1.webp
 focus: sredina
 featured: false
 sold: false
