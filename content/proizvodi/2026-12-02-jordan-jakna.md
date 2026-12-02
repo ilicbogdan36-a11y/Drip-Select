@@ -2,7 +2,7 @@
 title: Jordan Jakna
 brand: Jordan
 category: Gornji deo
-price: 9000
+price: 10000
 size: S
 color: Krem
 condition: 9
