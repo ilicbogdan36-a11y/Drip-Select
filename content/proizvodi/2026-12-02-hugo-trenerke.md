@@ -6,10 +6,10 @@ price: 6000
 size: S
 color: Siva
 condition: 9
-image: /images/products/1103-2-28-.png
-image2: /images/products/1103-2-29-.png
-image3: /images/products/1103-2-31-.png
-image4: /images/products/1103-2-30-.png
+image: /images/products/1103-2-28--1.webp
+image2: /images/products/1103-2-29--1.webp
+image3: /images/products/1103-2-31--1.webp
+image4: /images/products/1103-2-30--1.webp
 focus: sredina
 featured: false
 sold: false
