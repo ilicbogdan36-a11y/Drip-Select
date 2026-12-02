@@ -30,5 +30,11 @@
   "2026-12-02-napapijri-rainforest-zimska-jakna.md",
   "2026-12-02-nike-tech-fleece-2023.md"
  ],
- "pending": null
+ "pending": {
+  "files": [
+   "2026-12-02-lacoste-duks-1.md"
+  ],
+  "since": 1796245837841,
+  "first": 1796245837841
+ }
 }
