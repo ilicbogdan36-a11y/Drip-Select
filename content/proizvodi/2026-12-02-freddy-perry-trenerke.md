@@ -2,7 +2,7 @@
 title: Freddy Perry Trenerke
 brand: Fred Perry
 category: Donji deo
-price: 7000
+price: 6000
 size: M
 color: Krem
 komplet: 2026-12-02-freddy-perry-duks
