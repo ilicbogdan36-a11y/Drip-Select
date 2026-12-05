@@ -6,7 +6,7 @@ price: 7000
 size: M
 color: Krem
 komplet: 2026-12-02-freddy-perry-trenerke
-condition: 7
+condition: 9
 image: /images/products/1103-2-8--1.webp
 image2: /images/products/1103-2-9--1.webp
 image3: /images/products/1103-2-10--1.webp
