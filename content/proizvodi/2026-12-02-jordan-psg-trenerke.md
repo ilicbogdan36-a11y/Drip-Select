@@ -5,7 +5,7 @@ category: Donji deo
 price: 6000
 size: S
 color: Tamno Siva
-condition: 9
+condition: 10
 image: /images/products/1103-2-16--1.webp
 image2: /images/products/1103-2-17--1.webp
 image3: /images/products/1103-2-18--1.webp
