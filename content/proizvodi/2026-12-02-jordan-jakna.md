@@ -5,7 +5,7 @@ category: Gornji deo
 price: 10000
 size: S
 color: Krem
-condition: 9
+condition: 10
 image: /images/products/1103-2-4--1.webp
 image2: /images/products/1103-2-5--1.webp
 image3: /images/products/1103-2-6--1.webp
