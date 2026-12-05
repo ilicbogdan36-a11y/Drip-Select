@@ -11,7 +11,7 @@ import { ghCfg, readFile, readSold, reserve, sendMail, esc, sha, purge, REPLY_DE
 import { potrosiKod, otkljucajKod } from "../codes.js";
 
 const INSTAGRAM = "dripselect.rs";   // za mejl kupcu; može da se promeni promenljivom IG_HANDLE
-const HTML_H = { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex, nofollow", "referrer-policy": "no-referrer" };
+const HTML_H = { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex, nofollow", "referrer-policy": "same-origin" };
 
 // ---------- zapamćena odluka ----------
 const mem = new Map();
@@ -36,7 +36,7 @@ async function setDecided(tok, a) {
 
 // ---------- stranica ----------
 function page(title, inner, status = 200) {
-  const html = `<!doctype html><html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>${esc(title)} | Drip Select</title>
+  const html = `<!doctype html><html lang="sr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="same-origin"><title>${esc(title)} | Drip Select</title>
 <style>*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#07080c;color:#f4f6fa;font:16px/1.5 Arial,sans-serif;display:flex;align-items:center;justify-content:center;padding:20px}
 .c{width:100%;max-width:520px;background:#0f121a;border:1px solid #1f2430;border-radius:16px;padding:28px 22px}.k{font:700 12px Arial,sans-serif;letter-spacing:3px;color:#6fb1ff;margin-bottom:10px}
 h1{margin:0 0 10px;font-size:24px}p{margin:0 0 14px;color:#cbd5e6}.m{color:#8b93a7;font-size:14px}.it{background:#07080c;border:1px solid #1f2430;border-radius:10px;padding:12px 14px;margin:0 0 14px;white-space:pre-line;color:#f4f6fa}
