@@ -6,10 +6,10 @@ price: 7000
 size: M
 color: Tamno Plava
 condition: 8
-image: /images/products/img_3012.jpeg
-image2: /images/products/img_3015.jpeg
-image3: /images/products/img_3019.jpeg
-image4: /images/products/img_3020.jpeg
+image: /images/products/img_3012.webp
+image2: /images/products/img_3015.webp
+image3: /images/products/img_3019.webp
+image4: /images/products/img_3020.webp
 focus: sredina
 featured: false
 sold: false
