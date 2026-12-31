@@ -6,10 +6,10 @@ price: 6000
 size: M
 color: Braon
 condition: 10
-image: /images/products/img_3286.jpeg
-image2: /images/products/img_3198.jpeg
-image3: /images/products/img_3199.jpeg
-image4: /images/products/img_3200.jpeg
+image: /images/products/img_3286.webp
+image2: /images/products/img_3198.webp
+image3: /images/products/img_3199.webp
+image4: /images/products/img_3200.webp
 focus: sredina
 featured: false
 sold: false
