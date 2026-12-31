@@ -6,10 +6,10 @@ price: 6500
 size: M
 color: Crno-Zelena
 condition: 6
-image: /images/products/img_3022.jpeg
-image2: /images/products/img_3026.jpeg
-image3: /images/products/img_3027.jpeg
-image4: /images/products/img_3028.jpeg
+image: /images/products/img_3022.webp
+image2: /images/products/img_3026.webp
+image3: /images/products/img_3027.webp
+image4: /images/products/img_3028.webp
 focus: sredina
 featured: false
 sold: false
