@@ -6,10 +6,10 @@ price: 6000
 size: S
 color: Crna
 condition: 9
-image: /images/products/img_3148.jpeg
-image2: /images/products/img_3151.jpeg
-image3: /images/products/img_3152.jpeg
-image4: /images/products/img_3153.jpeg
+image: /images/products/img_3148.webp
+image2: /images/products/img_3151.webp
+image3: /images/products/img_3152.webp
+image4: /images/products/img_3153.webp
 focus: sredina
 featured: false
 sold: false
