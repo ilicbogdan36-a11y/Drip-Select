@@ -959,6 +959,8 @@ document.addEventListener("submit",function(e){if(e.target.id!=="wi")return;e.pr
   .then(function(){bx.innerHTML='<div class="done" style="padding:30px 0"><div class="ic">'+ico('send')+'</div><h3>Zahtev je poslat</h3><p>Javljamo ti se sa cenom čim nađemo proizvod.'+(LIVE?'':' (Simulacija: na pravom sajtu ti stiže na mejl.)')+'</p><p>Čekanje na paket može da traje i do mesec dana.</p>'+(igOn()?'<p>Za sve informacije piši nam na Instagramu, tamo smo uvek dostupni.</p><p>'+igLink()+'</p>':'')+'</div>'})
   .catch(function(er){bx.insertAdjacentHTML("beforeend",'<p class="err">'+(errMsg(er)||'Slanje nije uspelo, pokušaj ponovo.')+'</p>')})});
 var F={q:"",b:"",s:"",c:"",d:""};
+/* link za poruke kupcima: /proizvodi?vel=M odmah prikazuje samo dostupne komade te veličine (F.a=1 krije prodate dok kupac ne promeni veličinu ili poništi filtere) */
+(function(){var m=/[?&]vel=([a-z0-9]{1,5})(?:&|$)/i.exec(location.search);if(m){F.s=m[1].toUpperCase();F.a=1}})();
 /* gornji/donji deo: vrednost iz admina svodi se na dve dozvoljene (veličina slova i razmaci ne smeju da naprave treći filter) */
 function catOf(v){v=String(v||"").trim().toLowerCase();return /^gornji/.test(v)?"Gornji deo":/^donji/.test(v)?"Donji deo":""}
 var ORD={cat:["Gornji deo","Donji deo"],size:["XS","S","M","L","XL","XXL","XXXL"]};
@@ -985,7 +987,7 @@ function colOpts(){var seen=[],o=[];P.forEach(function(p){colsOf(p).forEach(func
 function chips(k,l,v){var op=k==="color"?colOpts():uniq(k);if(!op.length)return"";return '<div class="fg"><span class="fl">'+l+'</span><div class="ch">'+op.map(function(x){var d=k==="color"?'<i class="dot" style="background:'+colorBg(x,"")+'"></i>':'';return '<button type="button" class="chip'+(F[v]===x?' on':'')+'" data-f="'+v+'" data-v="'+esc(x)+'">'+d+esc(x)+'</button>'}).join("")+'</div></div>'}
 function drawGrid(an){
   var q=F.q.trim().toLowerCase(),h="";
-  var list=P.filter(function(p){return(!q||(p.name+" "+p.brand+" "+p.color+" "+p.cat).toLowerCase().indexOf(q)>-1)&&(!F.d||p.cat===F.d)&&(!F.b||p.brand===F.b)&&(!F.s||p.size===F.s)&&(!F.c||colsOf(p).indexOf(F.c)>-1)}).sort(function(a,b){return sold(a.id)-sold(b.id)});
+  var list=P.filter(function(p){return(!q||(p.name+" "+p.brand+" "+p.color+" "+p.cat).toLowerCase().indexOf(q)>-1)&&(!F.d||p.cat===F.d)&&(!F.b||p.brand===F.b)&&(!F.s||p.size===F.s)&&(!F.a||!sold(p.id))&&(!F.c||colsOf(p).indexOf(F.c)>-1)}).sort(function(a,b){return sold(a.id)-sold(b.id)});
   $("#flt").innerHTML=chips("cat","Kategorija","d")+chips("brand","Brend","b")+chips("size","Veličina","s")+chips("color","Boja","c");
   $("#cnt").textContent=list.length+" / "+P.length+" proizvoda";
   list.forEach(function(p,i){var s=sold(p.id);
@@ -1234,7 +1236,7 @@ document.addEventListener("click",function(e){
   if(t.closest("[data-lbx]")||t.id==="lb")return lbClose();
   if(b=t.closest("[data-sold]")){sync();var i1=+b.getAttribute("data-sold"),x1=S.sold.indexOf(i1);if(x1>-1)S.sold.splice(x1,1);else S.sold.push(i1);save();head();return admin()}
   if(b=t.closest("[data-del]")){var d1=+b.getAttribute("data-del"),ne=function(i){return i!==d1};P=P.filter(function(p){return ne(p.id)});S.sold=S.sold.filter(ne);S.cart=S.cart.filter(ne);co=co.filter(ne);save();head();return admin()}
-  if(b=t.closest("[data-f]")){var k1=b.getAttribute("data-f"),v1=b.getAttribute("data-v");F[k1]=F[k1]===v1?"":v1;return drawGrid(0)}
+  if(b=t.closest("[data-f]")){var k1=b.getAttribute("data-f"),v1=b.getAttribute("data-v");F[k1]=F[k1]===v1?"":v1;if(k1==="s")F.a=0;return drawGrid(0)}
   if(t.closest("[data-fx]")){F={q:"",b:"",s:"",c:"",d:""};var qi=$("#q");if(qi)qi.value="";return drawGrid(0)}
   if(b=t.closest("[data-rm]")){S.cart=S.cart.filter(function(i){return i!=b.getAttribute("data-rm")});save();head();return cart()}
   if(t.closest("[data-tokasa]")){co=S.cart.slice();closeCart();return go("kasa")}
